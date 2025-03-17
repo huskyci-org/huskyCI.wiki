@@ -1,6 +1,6 @@
 huskyCI is an open source tool that orchestrates security tests and centralizes all results into a database for further analysis and metrics. It can currently perform static security analysis in Python, Ruby, JavaScript, Golang, Java, and HCL. It can also audit repositories for secrets like AWS Secret Keys, Private SSH Keys, and many others.
 
-## Analysis tools currently included in HuskyCI:
+## Supported analysis tools
 - Gosec (Golang)
 - Bandit (Python)
 - Brakeman (Ruby)
@@ -12,7 +12,7 @@ huskyCI is an open source tool that orchestrates security tests and centralizes 
 - Trivy (C#, Java, C++, VBA)
 - Osvscanner (Generic)
 
-## Infrastructures HuskyCI can be deployed on
+## Supported Infrastructures
 - Kubernetes
 - Docker
 - Tsuru
