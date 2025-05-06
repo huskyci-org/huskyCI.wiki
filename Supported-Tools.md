@@ -1,5 +1,3 @@
-# Supported Tools
-
 HuskyCI integrates with the following static analysis tools:
 
 ## Language-Specific Tools
