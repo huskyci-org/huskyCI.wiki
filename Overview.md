@@ -1,5 +1,3 @@
-# Overview
-
 HuskyCI is an open-source tool that orchestrates security tests and centralizes results into a database for further analysis. It integrates seamlessly into CI pipelines, enabling developers to identify and address vulnerabilities early.
 
 ## Key Features
