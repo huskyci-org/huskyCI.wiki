@@ -1,5 +1,3 @@
-# Supported Infrastructures
-
 HuskyCI supports the following infrastructures for running security tests:
 
 ## Docker
